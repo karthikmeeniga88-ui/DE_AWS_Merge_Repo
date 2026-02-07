@@ -1,0 +1,5 @@
+test
+
+%pip install dbdemos -U
+import dbdemos
+dbdemos.install('delta-lake')
